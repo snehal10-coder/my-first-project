@@ -1,0 +1,8 @@
+def add(a , b): return a + b
+  def substract(a , b): return a - b
+  def multiply(a , b): return a * b
+  def divide(a , b):return a/b
+  print("addition",add(7,4))
+  print("substraction:",subtract(6,8))
+  print("multiplication:",multiply(8,4))
+  print("divition:",divide(9,5))
